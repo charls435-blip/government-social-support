@@ -1,0 +1,48 @@
+/* Load Inter from Google Fonts (weights chosen for common use) */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+/* Global box-sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Apply Inter font across the project with sensible fallbacks */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol";
+}
+
+/* Ensure root element takes full height */
+#root {
+  height: 100%;
+}
+
+/* Headings and text */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+
+/* Main container used across the app */
+.main-container {
+  width: 100%;
+  margin: 0 auto;
+  max-width: 1920px;
+  padding-left: 24px;
+  padding-right: 24px;
+  box-sizing: border-box;
+}

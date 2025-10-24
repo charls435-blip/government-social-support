@@ -1,0 +1,151 @@
+{
+  "app": {
+    "title": "الدعم الاجتماعي الحكومي"
+  },
+  "ai": {
+    "modal": {
+      "title": "مساعد الكتابة بالذكاء الاصطناعي",
+      "loading": "جاري إنشاء اقتراح النص...",
+      "description": "راجع وعدل الاقتراح الذي تم إنشاؤه بواسطة الذكاء الاصطناعي أدناه. يمكنك قبوله كما هو، أو إجراء تغييرات، أو رفضه.",
+      "placeholder": "سيظهر النص الذي تم إنشاؤه بالذكاء الاصطناعي هنا...",
+      "discard": "رفض",
+      "edit": "تعديل",
+      "cancel": "إلغاء",
+      "accept": "قبول"
+    },
+    "generating": "جاري الإنشاء...",
+    "helpMeWrite": "ساعدني في الكتابة",
+    "errors": {
+      "notConfigured": "مساعد الكتابة بالذكاء الاصطناعي غير مُعد. الرجاء إضافة مفتاح OpenAI API إلى متغيرات البيئة.",
+      "timeout": "انتهت مهلة الطلب. يرجى المحاولة مرة أخرى.",
+      "failed": "فشل إنشاء النص. يرجى المحاولة مرة أخرى أو الكتابة يدويًا."
+    }
+  },
+  "form": {
+    "info": {
+      "familyFinancialInfo": {
+        "matiralStatus": {
+          "label": "الحالة الاجتماعية",
+          "placeholder": "اختر حالتك الاجتماعية",
+          "single": "أعزب",
+          "married": "متزوج",
+          "divorced": "مطلق",
+          "widowed": "أرمل"
+        },
+        "dependents": {
+          "label": "المعالون",
+          "placeholder": "أدخل عدد المعالين"
+        },
+        "employmentStatus": {
+          "label": "حالة التوظيف",
+          "placeholder": "اختر حالة التوظيف",
+          "employed": "موظف",
+          "unemployed": "عاطل عن العمل",
+          "self-employed": "عمل حر",
+          "retired": "متقاعد",
+          "student": "طالب",
+          "other": "أخرى"
+        },
+        "monthlyIncome": {
+          "label": "الدخل الشهري",
+          "placeholder": "أدخل دخلك الشهري"
+        },
+        "incomeSource": {
+          "placeholder": "اختر مصدر الدخل",
+          "aed": "درهم إماراتي",
+          "usd": "دولار أمريكي",
+          "other": ""
+        },
+        "housingStatus": {
+          "label": "حالة السكن",
+          "placeholder": "اختر حالة السكن",
+          "own": "ملك",
+          "rent": "إيجار",
+          "live-with-family": "مع العائلة",
+          "company-provided": "من الشركة",
+          "other": "أخرى"
+        },
+        "title": "المعلومات العائلية والمالية"
+      },
+      "personalInformation": {
+        "name": {
+          "label": "الاسم",
+          "placeholder": "أدخل اسمك"
+        },
+        "nationalId": {
+          "label": "الهوية الوطنية",
+          "placeholder": "أدخل رقم هويتك الوطنية"
+        },
+        "dateOfBirth": {
+          "label": "تاريخ الميلاد"
+        },
+        "gender": {
+          "label": "الجنس",
+          "male": "ذكر",
+          "female": "أنثى",
+          "others": "آخر"
+        },
+        "address": {
+          "label": "العنوان",
+          "placeholder": "أدخل عنوانك"
+        },
+        "city": {
+          "label": "المدينة",
+          "placeholder": "أدخل مدينتك"
+        },
+        "state": {
+          "label": "الإمارة",
+          "placeholder": "أدخل الإمارة"
+        },
+        "country": {
+          "label": "الدولة",
+          "placeholder": "أدخل الدولة"
+        },
+        "phoneNumber": {
+          "label": "رقم الهاتف",
+          "placeholder": "أدخل رقم هاتفك"
+        },
+        "email": {
+          "label": "البريد الإلكتروني",
+          "placeholder": "your@email.com"
+        },
+        "title": "المعلومات الشخصية"
+      },
+      "situationDescription": {
+        "currentFinancialSituation": {
+          "label": "الوضع المالي الحالي",
+          "placeholder": "صف دخلك الحالي ونفقاتك وأي تحديات مالية."
+        },
+        "employmentCircumstances": {
+          "label": "ظروف التوظيف",
+          "placeholder": "اشرح وظيفتك الحالية أو منصبك أو حالة التوظيف."
+        },
+        "applyingReason": {
+          "label": "سبب التقديم",
+          "placeholder": "صف بإيجاز سبب تقديمك وكيف سيساعدك الدعم."
+        },
+        "title": "وصف الحالة"
+      },
+      "navigation": {
+        "previous": "رجوع",
+        "next": "متابعة",
+        "submit": "إرسال"
+      }
+    },
+    "validation": {
+      "errors": {
+        "required": "هذا الحقل مطلوب",
+        "emailInvalid": "الرجاء إدخال عنوان بريد إلكتروني صحيح",
+        "mustBeNumber": "يجب أن يكون رقمًا",
+        "cannotBeNegative": "لا يمكن أن يكون سالبًا"
+      }
+    }
+  },
+  "pages": {
+    "submitted": {
+      "title": "تم إرسال الطلب",
+      "description": "شكراً لك على تقديم معلوماتك. ستتلقى تحديثاً عبر البريد الإلكتروني بمجرد اكتمال المراجعة.",
+      "redirectButton": "العودة للصفحة الرئيسية"
+    }
+  }
+}

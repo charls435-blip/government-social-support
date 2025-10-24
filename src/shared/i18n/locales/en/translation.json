@@ -1,0 +1,151 @@
+{
+  "app": {
+    "title": "Government Social Support"
+  },
+  "ai": {
+    "modal": {
+      "title": "AI Writing Assistant",
+      "loading": "Generating your text suggestion...",
+      "description": "Review and edit the AI-generated suggestion below. You can accept it as is, make changes, or discard it.",
+      "placeholder": "AI-generated text will appear here...",
+      "discard": "Discard",
+      "edit": "Edit",
+      "cancel": "Cancel",
+      "accept": "Accept"
+    },
+    "generating": "Generating...",
+    "helpMeWrite": "Help Me Write",
+    "errors": {
+      "notConfigured": "AI Writing Assistant is not configured. Please add your OpenAI API key to the environment variables.",
+      "timeout": "Request timed out. Please try again.",
+      "failed": "Failed to generate text. Please try again or write manually."
+    }
+  },
+  "form": {
+    "info": {
+      "familyFinancialInfo": {
+        "matiralStatus": {
+          "label": "Marital Status",
+          "placeholder": "Select your marital status",
+          "single": "Single",
+          "married": "Married",
+          "divorced": "Divorced",
+          "widowed": "Widowed"
+        },
+        "dependents": {
+          "label": "Dependents",
+          "placeholder": "Enter the number of dependents"
+        },
+        "employmentStatus": {
+          "label": "Employment Status",
+          "placeholder": "Select your employment status",
+          "employed": "Employed",
+          "unemployed": "Unemployed",
+          "self-employed": "Self-employed",
+          "retired": "Retired",
+          "student": "Student",
+          "other": "Other"
+        },
+        "monthlyIncome": {
+          "label": "Monthly Income",
+          "placeholder": "Enter your monthly income"
+        },
+        "incomeSource": {
+          "placeholder": "Select your income source",
+          "aed": "AED",
+          "usd": "USD",
+          "other": "Other"
+        },
+        "housingStatus": {
+          "label": "Housing Status",
+          "placeholder": "Select your housing status",
+          "own": "Own",
+          "rent": "Rent",
+          "live-with-family": "Live with family",
+          "company-provided": "Company provided",
+          "other": "Other"
+        },
+        "title": "Family & Financial Info"
+      },
+      "personalInformation": {
+        "name": {
+          "label": "Name",
+          "placeholder": "Enter your name"
+        },
+        "nationalId": {
+          "label": "National ID",
+          "placeholder": "Enter your national ID"
+        },
+        "dateOfBirth": {
+          "label": "Date of Birth"
+        },
+        "gender": {
+          "label": "Gender",
+          "male": "Male",
+          "female": "Female",
+          "others": "Others"
+        },
+        "address": {
+          "label": "Address",
+          "placeholder": "Enter your address"
+        },
+        "city": {
+          "label": "City",
+          "placeholder": "Enter your city"
+        },
+        "state": {
+          "label": "State",
+          "placeholder": "Enter your state"
+        },
+        "country": {
+          "label": "Country",
+          "placeholder": "Enter your country"
+        },
+        "phoneNumber": {
+          "label": "Phone",
+          "placeholder": "Enter your phone"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "your@email.com"
+        },
+        "title": "Personal Informaton"
+      },
+      "situationDescription": {
+        "currentFinancialSituation": {
+          "label": "Current Financial Situation",
+          "placeholder": "Describe your current income, expenses, and any financial challenges."
+        },
+        "employmentCircumstances": {
+          "label": "Employment Circumstances",
+          "placeholder": "Explain your current job, position, or employment status."
+        },
+        "applyingReason": {
+          "label": "Reason for Applying",
+          "placeholder": "Briefly describe why you are applying and how the support will help you."
+        },
+        "title": "Situation Descriptions"
+      },
+      "navigation": {
+        "previous": "Back",
+        "next": "Continue",
+        "submit": "Submit"
+      }
+    },
+    "validation": {
+      "errors": {
+        "required": "This field is required",
+        "emailInvalid": "Please enter a valid email address",
+        "mustBeNumber": "Must be a number",
+        "cannotBeNegative": "Cannot be negative"
+      }
+    }
+  },
+  "pages": {
+    "submitted": {
+      "title": "Application Submitted",
+      "description": "Thank you for providing your information. You’ll receive an update via email once the review is complete.",
+      "redirectButton": "Go to Home"
+    }
+  }
+}
